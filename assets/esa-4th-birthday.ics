@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Esa 4th Birthday//Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:esa-4th-birthday-20261222@invitation
+DTSTAMP:20261220T120000Z
+DTSTART:20261222T123000Z
+DTEND:20261222T153000Z
+SUMMARY:Esa's 4th Birthday
+LOCATION:Yacht at Dubai Marina\, Dubai\, United Arab Emirates
+DESCRIPTION:Esa is turning four! Join us for his birthday party on a yacht a
+ t Dubai Marina. With love\, Esa's family.
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:Esa's 4th Birthday today at 4:30 PM
+END:VALARM
+END:VEVENT
+END:VCALENDAR
